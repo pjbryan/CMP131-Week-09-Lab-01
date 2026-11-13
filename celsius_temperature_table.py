@@ -5,20 +5,22 @@
 # Assignment 09
 # 11/06/2026
 
-# Program table and dividers
-divider1 = "*******************"
-divider2 = "---------------------------"
-print ("", divider1)
 
-
-def celsius(f):
-  C=0.55556x(F - 32 ?)
-  print(c)
+# Function: Celsius to Fahrenheit conversion
+def celsius(fahrenheit):
+  convertedTemp = 0.55556 * (fahrenheit - 32) 
+  return (convertedTemp)
 
 # Main function
 def main():
-  for i in range(21):
-    celsius(f?)
+
+  # Program table and dividers
+  divider1 = "*******************"
+  divider2 = "---------------------------"
+  print ("CELSIUS TEMPERATURE TABLE", divider1)
+
+
+
 
 # Calling the main function
 main()

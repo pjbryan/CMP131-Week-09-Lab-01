@@ -18,6 +18,7 @@ def main():
   divider2 = "---------------------------"
   print("KINETIC ENERGY", divider1)
 
+  # Store user input
   mass = float(input("Enter the object's mass in kilograms: "))
   velocity = float(input("Enter the object's velocity in meters per second: "))
 
