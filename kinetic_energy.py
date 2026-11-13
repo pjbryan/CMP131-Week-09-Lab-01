@@ -16,7 +16,7 @@ def main():
   # Program table and dividers
   divider1 = "*******************"
   divider2 = "---------------------------"
-  print ("KINETIC ENERGY", divider1)
+  print("KINETIC ENERGY", divider1)
 
   mass = float(input("Enter the object's mass in kilograms: "))
   velocity = float(input("Enter the object's velocity in meters per second: "))
@@ -24,11 +24,11 @@ def main():
   # Call the function and display the result
   joules = kineticEnergy(mass, velocity)
 
-  print (divider2)
-  print ("SUMMARY")
-  print ("The object's mass in kilograms:", mass)
-  print ("The object's velocity in meters per second:", velocity)
-  print (f"The calculated kinetic energy: {joules:,.2f}")
+  print(divider2)
+  print("SUMMARY")
+  print("The object's mass in kilograms:", mass)
+  print("The object's velocity in meters per second:", velocity)
+  print(f"The calculated kinetic energy: {joules:,.2f}")
 
 # Calling the main function
 main()
