@@ -22,6 +22,10 @@ def main():
   mass = float(input("Enter the object's mass in kilograms: "))
   velocity = float(input("Enter the object's velocity in meters per second: "))
 
+  if mass < 0 or velocity < 0:
+    print("Error: Mass and velocity cannot be below zero.")
+    return
+
   # Call the function and display the result
   joules = kineticEnergy(mass, velocity)
 
