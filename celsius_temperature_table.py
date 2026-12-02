@@ -6,7 +6,7 @@
 # 11/06/2026
 
 
-# Function: Celsius to Fahrenheit conversion
+# Function: Fahrenheit to Celcius conversion
 def celsius(fahrenheit):
   convertedTemp = 5 / 9 * (fahrenheit - 32) 
   return (convertedTemp)
@@ -23,8 +23,7 @@ def main():
 
   # Display Fahrenheit temperatures from 0 through 20 in Celsius
   for fahrenheit in range(0, 21):
-    converted_temp = celsius(fahrenheit)
-    print(f"{fahrenheit:<14}{converted_temp:.2f}")
-
+    convertedTemp = celsius(fahrenheit)
+    print(f"{fahrenheit:<15}{convertedTemp:>7.2f}")
 
 main()
